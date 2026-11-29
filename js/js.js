@@ -420,7 +420,7 @@ class KnowledgeCheck {
     try {
       if (!this.container) return;
       
-      const res = await fetch('/data/akc.json?v=20260222');
+      const res = await fetch('/data/akc.json?v=20261129');
       if (!res.ok) throw new Error('Failed to load knowledge checks');
       
       const data = await res.json();
