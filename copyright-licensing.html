@@ -28,7 +28,7 @@
 		<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 		<link href="/css/swiper.css" rel="stylesheet">
-		<link href="/css/style.css?v=20261122" rel="stylesheet">
+		<link href="/css/style.css?v=20261129" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 		<script>
 		!function(){const e=localStorage.getItem("theme"),t=window.matchMedia("(prefers-color-scheme: dark)").matches,n=e||(t?"dark":"light");document.documentElement.setAttribute("data-bs-theme",n),"undefined"!=typeof document&&document.addEventListener("DOMContentLoaded",(function(){const e=document.getElementById("theme-mode");e&&(e.checked="dark"===n,e.addEventListener("change",(function(){const e=this.checked?"dark":"light";document.documentElement.setAttribute("data-bs-theme",e),localStorage.setItem("theme",e)})))}))}();
@@ -412,8 +412,34 @@
 
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
+										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#dataMining">
+											<i class="bi bi-database-gear me-2"></i> 5. Text and Data Mining & Machine Processing
+										</button>
+									</h2>
+									<div id="dataMining" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
+										<div class="accordion-body">
+											<p class="mb-3">
+												Published articles are licensed under the stated Creative Commons Attribution 4.0 International (CC BY 4.0) licence. Uses permitted by that licence, including text and data mining (TDM), machine learning training, and automated processing, are governed solely by the licence terms and applicable law. Users must retain attribution, licence notices, and all required metadata when extracting or processing content. The journal does not grant rights beyond those held by the publisher and authors, nor does it provide separate TDM licenses for AI companies or third-party aggregators. Any use exceeding CC BY 4.0 permissions requires direct permission from the copyright holder.
+											</p>
+											<div class="alert alert-info border-0 shadow-sm mb-3" role="alert">
+												<div class="d-flex">
+													<i class="bi bi-robot me-3 fs-4 text-primary"></i>
+													<div>
+														<h6 class="alert-heading fw-bold mb-1 small">AI Training & Model Development</h6>
+														<p class="mb-0 small">
+															SOLAV Journal permits the use of published content for AI model training only to the extent explicitly allowed by the CC BY 4.0 license. Commercial AI companies must comply with full attribution requirements and may not claim ownership over derived models trained on our content without additional licensing agreements. We do not offer blanket TDM waivers for AI entities.
+														</p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="accordion-item bg-light border-opacity-10">
+									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#authorrights">
-											<i class="bi bi-person-check me-2"></i> 5. Author Rights
+											<i class="bi bi-person-check me-2"></i> 6. Author Rights
 										</button>
 									</h2>
 									<div id="authorrights" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -434,7 +460,7 @@
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#userrights">
-											<i class="bi bi-people me-2"></i> 6. User Rights
+											<i class="bi bi-people me-2"></i> 7. User Rights
 										</button>
 									</h2>
 									<div id="userrights" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -454,7 +480,7 @@
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#attribution">
-											<i class="bi bi-tag me-2"></i> 7. Attribution Requirements
+											<i class="bi bi-tag me-2"></i> 8. Attribution Requirements
 										</button>
 									</h2>
 									<div id="attribution" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -478,7 +504,7 @@
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#thirdparty">
-											<i class="bi bi-box-seam me-2"></i> 8. Third-Party Material
+											<i class="bi bi-box-seam me-2"></i> 9. Third-Party Material
 										</button>
 									</h2>
 									<div id="thirdparty" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -495,14 +521,14 @@
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#archiving">
-											<i class="bi bi-archive me-2"></i> 9. Archiving and Preservation
+											<i class="bi bi-archive me-2"></i> 10. Archiving and Preservation
 										</button>
 									</h2>
 									<div id="archiving" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
 										<div class="accordion-body">
 											<p>SOLAV Journal ensures long-term preservation through:</p>
 											<ul>
-												<li>Zenodo (CERN), a CoreTrustSeal-certified repository</li>
+												<li>Zenodo (CERN)</li>
 												<li>External backup repositories</li>
 												<li>Institutional preservation systems</li>
 												<li>Redundant server storage</li>
@@ -514,8 +540,29 @@
 
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
+										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#Platform">
+											<i class="bi bi-diagram-3 me-2"></i> 11. Platform & Website Copyright
+										</button>
+									</h2>
+									<div id="Platform" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
+										<div class="accordion-body">
+											<p class="mb-3">
+												The CC BY 4.0 license applies exclusively to published scholarly articles and their associated metadata. It does not extend to the SOLAV Journal website itself.
+											</p>
+											<ul class="mb-3">
+												<li><strong>Website Design & Software:</strong> The visual design, CSS, HTML structure, JavaScript functionality, and proprietary static publishing architecture are owned by Leothar Company and are not licensed under CC BY 4.0.</li>
+												<li><strong>Original Site Content:</strong> Policy pages, editorial statements, navigation elements, logos, icons, and non-article textual content are © Leothar Company 2025–2026. All rights reserved unless otherwise noted.</li>
+												<li><strong>Permitted Use:</strong> Users may link to the website and quote short excerpts for commentary or attribution purposes under fair use/fair dealing principles. Reproduction of substantial portions of the website design or code requires prior written permission from Leothar Company.</li>
+												<li><strong>Article Distinction:</strong> Individual published articles remain fully governed by CC BY 4.0 regardless of where they appear on the platform. Authors retain copyright of their work; Leothar Company holds no claim over article content beyond the non-exclusive publishing rights granted in Section 2.</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="accordion-item bg-light border-opacity-10">
+									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#agreement">
-											<i class="bi bi-file-earmark-check me-2"></i> 10. Author Publishing Agreement
+											<i class="bi bi-file-earmark-check me-2"></i> 12. Author Publishing Agreement
 										</button>
 									</h2>
 									<div id="agreement" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -535,7 +582,7 @@
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#exceptions">
-											<i class="bi bi-exclamation-triangle me-2"></i> 11. Exceptions and Special Licenses
+											<i class="bi bi-exclamation-triangle me-2"></i> 13. Exceptions and Special Licenses
 										</button>
 									</h2>
 									<div id="exceptions" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -549,7 +596,7 @@
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#compliance">
-											<i class="bi bi-shield-check me-2"></i> 12. Policy Compliance
+											<i class="bi bi-shield-check me-2"></i> 14. Policy Compliance
 										</button>
 									</h2>
 									<div id="compliance" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -568,7 +615,7 @@
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#updates">
-											<i class="bi bi-arrow-clockwise me-2"></i> 13. Policy Updates
+											<i class="bi bi-arrow-clockwise me-2"></i> 15. Policy Updates
 										</button>
 									</h2>
 									<div id="updates" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -582,7 +629,7 @@
 								<div class="accordion-item bg-light border-opacity-10">
 									<h2 class="accordion-header">
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#contact">
-											<i class="bi bi-envelope me-2"></i> 14. Contact Information
+											<i class="bi bi-envelope me-2"></i> 16. Contact Information
 										</button>
 									</h2>
 									<div id="contact" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
@@ -847,8 +894,8 @@
 												<i class="bi bi-archive fs-lg" data-bs-toggle="tooltip" data-bs-title="Archived &amp; preserved in"></i>
 											</div>
 											<div class="footer-pill__icons p-1 pb-1 ps-2 pe-3">
-												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Permanent archive via Zenodo (CERN), CoreTrustSeal-certified"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
-												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Permanent, censorship-resistant digital preservation via the Internet Archive"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
+												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Zenodo repository records for deposited articles"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
+												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Internet Archive collection"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
 												<a href="https://osf.io/2yskf/" target="_blank" rel="noopener" title="Metadata &amp; supplemental preservation via OSF"><img src="/images/osf-logo.svg" alt="OSF"></a>
 											</div>
 										</div>
@@ -878,10 +925,11 @@
 							</div>
 						</div>
 						<div class="col-md-6 order-md-1" id="footer-info">
-							<p class="mb-0">
+							<p class="mb-0 small">
 								<strong>Your privacy matters</strong>. Essential cookies enable core functionality. Analytics cookies are disabled until explicit consent is given via <a href="#" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover" data-bs-toggle="modal" data-bs-target="#privacyModal" data-activate-tab="cookiesTab">Cookie Preferences</a>.
-								<br><strong>Platform Infrastructure:</strong> Proprietary Static Publishing Architecture developed by Leothar Company.
-								<br>&copy; <span id="currentYear"></span> SOLAV Journal. This is an open access journal distributed under the 
+        						<br><span class="fw-semibold">Articles:</span> Open access under 
+        						<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" class="text-decoration-none">CC BY 4.0</a>. Authors retain copyright.
+								<br><span class="fw-semibold">Platform:</span> Website design, software &amp; site content © Leothar Company 2025–2026. All rights reserved.
 								<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover">CC BY 4.0</a>.
 								<ul class="list-inline col-12 p-0 m-0 pt-2">
 									<li class="list-inline-item p-0 m-0"><a href="/privacy" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover link-offset-2">Privacy Policy</a><span class="text-primary p-0 m-0 px-2">●</span></li>
@@ -897,10 +945,10 @@
 	
 		<script src="/js/jarallax.js"></script>
 		<script src="/js/swiper.js"></script>
-		<script src="/js/js.js?v=20260311"></script>
+		<script src="/js/js.js?v=20261129"></script>
 		<script>
 			document.querySelectorAll('.mobile-nav-link').forEach(function(link) { link.addEventListener('click', function() { document.querySelectorAll('.offcanvas.show').forEach(function(el) { const instance = bootstrap.Offcanvas.getInstance(el); if (instance) { instance.hide(); } }); }); });
-			document.getElementById('currentYear').textContent = new Date().getFullYear();
+			
 			(() => {
 				'use strict';
 				const getStoredTheme = () => localStorage.getItem('theme');

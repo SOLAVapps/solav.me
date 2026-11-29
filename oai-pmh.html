@@ -28,7 +28,7 @@
 		<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 		<link href="/css/swiper.css" rel="stylesheet">
-		<link href="/css/style.css?v=20261122" rel="stylesheet">
+		<link href="/css/style.css?v=20261129" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 		<script>
 		!function(){const e=localStorage.getItem("theme"),t=window.matchMedia("(prefers-color-scheme: dark)").matches,n=e||(t?"dark":"light");document.documentElement.setAttribute("data-bs-theme",n),"undefined"!=typeof document&&document.addEventListener("DOMContentLoaded",(function(){const e=document.getElementById("theme-mode");e&&(e.checked="dark"===n,e.addEventListener("change",(function(){const e=this.checked?"dark":"light";document.documentElement.setAttribute("data-bs-theme",e),localStorage.setItem("theme",e)})))}))}();
@@ -257,7 +257,7 @@
 											<div class="border rounded-3 p-3 h-100">
 												<h5 class="mb-3"><i class="bi bi-http text-success me-2"></i>HTTP GET Requests</h5>
 												<p>All OAI-PMH requests are made via standard HTTP GET with query parameters:</p>
-												<pre class="bg-dark text-light p-3 rounded">GET /oai?verb=Identify&metadataPrefix=oai_dc</pre>
+												<pre class="bg-dark text-light p-3 rounded">GET /oai?verb=Identify</pre>
 											</div>
 										</div>
 										<div class="col-md-6">
@@ -283,80 +283,36 @@
 							<div class="card bg-light shadow-lg rounded-3 border border-opacity-10">
 								<div class="card-body p-4">
 									<h3 class="h4 mb-3"><i class="bi bi-diagram-3 text-primary me-2"></i>Supported OAI-PMH Verbs</h3>
-									<p>SOLAV Journal implements all six mandatory OAI-PMH verbs as specified in the protocol version 2.0:</p>
-									
-									<div class="row g-4 mt-3">
-										<div class="col-md-6">
-											<div class="text-center p-3 border rounded-3 h-100">
-												<div class="bg-primary bg-opacity-10 rounded-circle d-inline-flex justify-content-center align-items-center mb-3" style="width: 50px; height: 50px;">
-													<i class="bi bi-info-lg text-primary"></i>
-												</div>
-												<h4 class="h5">Identify</h4>
-												<p class="mb-0 small">Retrieve repository identification information, policies, and administrative details.</p>
-											</div>
-										</div>
-										<div class="col-md-6">
-											<div class="text-center p-3 border rounded-3 h-100">
-												<div class="bg-success bg-opacity-10 rounded-circle d-inline-flex justify-content-center align-items-center mb-3" style="width: 50px; height: 50px;">
-													<i class="bi bi-list-check text-success"></i>
-												</div>
-												<h4 class="h5">ListMetadataFormats</h4>
-												<p class="mb-0 small">List metadata formats supported by the repository for specific items.</p>
-											</div>
-										</div>
-										<div class="col-md-6">
-											<div class="text-center p-3 border rounded-3 h-100">
-												<div class="bg-info bg-opacity-10 rounded-circle d-inline-flex justify-content-center align-items-center mb-3" style="width: 50px; height: 50px;">
-													<i class="bi bi-collection text-info"></i>
-												</div>
-												<h4 class="h5">ListSets</h4>
-												<p class="mb-0 small">Retrieve the set structure of the repository for selective harvesting.</p>
-											</div>
-										</div>
-										<div class="col-md-6">
-											<div class="text-center p-3 border rounded-3 h-100">
-												<div class="bg-warning bg-opacity-10 rounded-circle d-inline-flex justify-content-center align-items-center mb-3" style="width: 50px; height: 50px;">
-													<i class="bi bi-hash text-warning"></i>
-												</div>
-												<h4 class="h5">ListIdentifiers</h4>
-												<p class="mb-0 small">Retrieve identifiers of records matching specified criteria without full metadata.</p>
-											</div>
-										</div>
-										<div class="col-md-6">
-											<div class="text-center p-3 border rounded-3 h-100">
-												<div class="bg-danger bg-opacity-10 rounded-circle d-inline-flex justify-content-center align-items-center mb-3" style="width: 50px; height: 50px;">
-													<i class="bi bi-file-earmark-text text-danger"></i>
-												</div>
-												<h4 class="h5">ListRecords</h4>
-												<p class="mb-0 small">Harvest complete records with metadata matching specified criteria.</p>
-											</div>
-										</div>
-										<div class="col-md-6">
-											<div class="text-center p-3 border rounded-3 h-100">
-												<div class="bg-secondary bg-opacity-10 rounded-circle d-inline-flex justify-content-center align-items-center mb-3" style="width: 50px; height: 50px;">
-													<i class="bi bi-search text-primary"></i>
-												</div>
-												<h4 class="h5">GetRecord</h4>
-												<p class="mb-0 small">Retrieve a single record with its metadata using a unique identifier.</p>
+									<p class="mb-3">
+										SOLAV Journal implements the six mandatory OAI-PMH 2.0 verbs. Support for each verb has been validated against the production endpoint as of November 2026:
+									</p>
+									<ul class="small mb-3">
+										<li><strong>Identify:</strong> <i class="bi bi-patch-check-fill text-success"></i> Verified. Returns correct repository name, admin email (editor@solav.me), protocol version 2.0, daily granularity, and earliest datestamp (2025-01-01).</li>
+										<li><strong>ListMetadataFormats:</strong> <i class="bi bi-patch-check-fill text-success"></i> Verified. Returns only oai_dc format.</li>
+										<li><strong>ListSets:</strong> <i class="bi bi-patch-check-fill text-success"></i> Implemented. Returns dynamic sets by year and article type. If no sets exist for a query, returns noSetHierarchy error per spec.</li>
+										<li><strong>ListIdentifiers:</strong> <i class="bi bi-exclamation-diamond-fill text-warning"></i> Tested. Supports oai_dc prefix and date filtering. Resumption tokens not yet implemented for large result sets.</li>
+										<li><strong>ListRecords:</strong> <i class="bi bi-exclamation-diamond-fill text-warning"></i> Tested. Supports oai_dc prefix and date filtering. Resumption tokens not yet implemented for large result sets.</li>
+										<li><strong>GetRecord:</strong> <i class="bi bi-exclamation-diamond-fill text-warning"></i> Tested. Retrieves individual records by identifier.</li>
+									</ul>
+									<div class="alert alert-warning border-0 shadow-sm mb-3" role="alert">
+										<div class="d-flex">
+											<i class="bi bi-exclamation-triangle-fill me-3 fs-4 text-warning"></i>
+											<div>
+												<h6 class="alert-heading fw-bold mb-1 small">Pagination Limitation</h6>
+												<p class="mb-0 small">
+													Resumption tokens are not yet implemented in production. Harvesters should use incremental date-range harvesting (from/until parameters) to avoid timeouts.
+												</p>
 											</div>
 										</div>
 									</div>
 									
-									<h4 class="h5 mt-5 mb-3">Granularity and Datestamps</h4>
-									<div class="row g-4">
-										<div class="col-md-6">
-											<div class="border-start border-3 border-primary ps-3">
-												<h5 class="mb-2">Datestamp Granularity</h5>
-												<p class="mb-0"><strong>YYYY-MM-DD</strong> (daily granularity). All datestamps reflect UTC timezone.</p>
-											</div>
-										</div>
-										<div class="col-md-6">
-											<div class="border-start border-3 border-success ps-3">
-												<h5 class="mb-2">Deleted Records Policy</h5>
-												<p class="mb-0"><strong>no</strong> - SOLAV Journal does not delete published records; all metadata remains permanently available.</p>
-											</div>
-										</div>
-									</div>
+									<h4 class="h5 mt-5 mb-3">Granularity and Deleted Records</h4>
+									<p class="mb-3">
+										<strong>Datestamp Granularity:</strong> YYYY-MM-DD (daily). All datestamps reflect UTC timezone. Earliest datestamp: 2025-01-01.
+									</p>
+									<p class="mb-3">
+										<strong>Deleted Record Policy:</strong> <code>deletedRecord=no</code>. This means the repository does not expose persistent deletion tombstones through OAI-PMH. It does NOT mean the journal never corrects, retracts, or removes content. Corrections, retractions, and withdrawals are communicated exclusively through the article landing page and publication record. Harvesters should check the article URL for current status.
+									</p>
 								</div>
 							</div>
 						</section>
@@ -366,86 +322,31 @@
 							
 							<div class="card bg-light shadow-lg rounded-3 border border-opacity-10">
 								<div class="card-body p-4">
-									<p class="lead mb-4">SOLAV Journal provides metadata in standardized formats to ensure interoperability with academic systems worldwide:</p>
-									
-									<div class="card mb-4 border-primary">
-										<div class="card-header bg-primary bg-opacity-10 p-0 m-0 w-100">
-											<h4 class="h3 mb-0 p-4 "><i class="bi bi-tags text-primary me-2"></i>oai_dc (Dublin Core)</h4>
-										</div>
-										<div class="card-body">
-											<p>The primary metadata format, implementing the <strong>Dublin Core Metadata Element Set, Version 1.1</strong> as specified in the OAI-PMH protocol.</p>
-											
-											<h5 class="mt-4 mb-3">Schema Information:</h5>
-											<div class="table-responsive">
-												<table class="table table-bordered">
-													<tr>
-														<th>Metadata Prefix</th>
-														<td><code>oai_dc</code></td>
-													</tr>
-													<tr>
-														<th>XML Schema</th>
-														<td><code>http://www.openarchives.org/OAI/2.0/oai_dc.xsd</code></td>
-													</tr>
-													<tr>
-														<th>Namespace</th>
-														<td><code>http://www.openarchives.org/OAI/2.0/oai_dc/</code></td>
-													</tr>
-													<tr>
-														<th>Dublin Core Elements Used</th>
-														<td>15 mandatory and optional elements as per DCMES</td>
-													</tr>
-												</table>
-											</div>
-											<h5 class="mt-4 mb-3">Dublin Core Mapping:</h5>
-											<div class="row g-3">
-												<div class="col-md-6">
-													<ul class="list-group">
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:title
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:creator
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:subject
-															<span class="badge bg-success rounded-pill">Optional</span>
-														</li>
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:description
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:publisher
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-													</ul>
-												</div>
-												<div class="col-md-6">
-													<ul class="list-group">
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:date
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:type
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:identifier
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:language
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-														<li class="list-group-item d-flex justify-content-between align-items-center">
-															dc:rights
-															<span class="badge bg-primary rounded-pill">Mandatory</span>
-														</li>
-													</ul>
-												</div>
+									<p class="mb-3">
+										The OAI-PMH endpoint currently exposes only one metadata format:
+									</p>
+									<div class="table-responsive mb-3">
+										<table class="table table-bordered table-sm small">
+											<thead><tr><th>Prefix</th><th>Schema</th><th>Namespace</th></tr></thead>
+											<tbody>
+												<tr>
+													<td>oai_dc</td>
+													<td><a href="http://www.openarchives.org/OAI/2.0/oai_dc.xsd">http://www.openarchives.org/OAI/2.0/oai_dc.xsd</a></td>
+													<td>http://www.openarchives.org/OAI/2.0/oai_dc/</td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+									<div class="alert alert-info border-0 shadow-sm mb-3" role="alert">
+										<div class="d-flex">
+											<i class="bi bi-info-circle-fill me-3 fs-4 text-primary"></i>
+											<div>
+												<h6 class="alert-heading fw-bold mb-1 small">Note on MARC21 Availability</h6>
+												<p class="mb-0 small">
+													While MARC21-tagged metadata files are generated and preserved for each article in the Internet Archive, 
+													<strong>the OAI-PMH endpoint does not currently support MARC21 as a harvestable format.</strong> 
+													Only oai_dc (Dublin Core) is available via the API. MARC21 files remain accessible as static archival deposits.
+												</p>
 											</div>
 										</div>
 									</div>
@@ -658,7 +559,7 @@
 	&lt;metadata&gt;
 		&lt;oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"&gt;
 		&lt;dc:title&gt;Continuous Publication in Online Scholarly Journals...&lt;/dc:title&gt;
-		&lt;dc:creator&gt;Khalil, Rizq&lt;/dc:creator&gt;
+		&lt;dc:creator&gt;Rizq, Khalil&lt;/dc:creator&gt;
 		&lt;dc:subject&gt;Continuous Publication&lt;/dc:subject&gt;
 		&lt;dc:description&gt;The digital paradigm in scholarly publishing...&lt;/dc:description&gt;
 		&lt;dc:date&gt;2025-06-06&lt;/dc:date&gt;
@@ -948,8 +849,8 @@
 												<i class="bi bi-archive fs-lg" data-bs-toggle="tooltip" data-bs-title="Archived &amp; preserved in"></i>
 											</div>
 											<div class="footer-pill__icons p-1 pb-1 ps-2 pe-3">
-												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Permanent archive via Zenodo (CERN), CoreTrustSeal-certified"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
-												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Permanent, censorship-resistant digital preservation via the Internet Archive"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
+												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Zenodo repository records for deposited articles"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
+												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Internet Archive collection"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
 												<a href="https://osf.io/2yskf/" target="_blank" rel="noopener" title="Metadata &amp; supplemental preservation via OSF"><img src="/images/osf-logo.svg" alt="OSF"></a>
 											</div>
 										</div>
@@ -979,10 +880,11 @@
 							</div>
 						</div>
 						<div class="col-md-6 order-md-1" id="footer-info">
-							<p class="mb-0">
+							<p class="mb-0 small">
 								<strong>Your privacy matters</strong>. Essential cookies enable core functionality. Analytics cookies are disabled until explicit consent is given via <a href="#" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover" data-bs-toggle="modal" data-bs-target="#privacyModal" data-activate-tab="cookiesTab">Cookie Preferences</a>.
-								<br><strong>Platform Infrastructure:</strong> Proprietary Static Publishing Architecture developed by Leothar Company.
-								<br>&copy; <span id="currentYear"></span> SOLAV Journal. This is an open access journal distributed under the 
+        						<br><span class="fw-semibold">Articles:</span> Open access under 
+        						<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" class="text-decoration-none">CC BY 4.0</a>. Authors retain copyright.
+								<br><span class="fw-semibold">Platform:</span> Website design, software &amp; site content © Leothar Company 2025–2026. All rights reserved.
 								<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover">CC BY 4.0</a>.
 								<ul class="list-inline col-12 p-0 m-0 pt-2">
 									<li class="list-inline-item p-0 m-0"><a href="/privacy" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover link-offset-2">Privacy Policy</a><span class="text-primary p-0 m-0 px-2">●</span></li>
@@ -1023,11 +925,11 @@
 
 		<script src="/js/jarallax.js"></script>
 		<script src="/js/swiper.js"></script>
-		<script src="/js/js.js?v=20260311"></script>
+		<script src="/js/js.js?v=20261129"></script>
 		<script>
 			document.querySelectorAll('.mobile-nav-link').forEach(function(link) { link.addEventListener('click', function() { document.querySelectorAll('.offcanvas.show').forEach(function(el) { const instance = bootstrap.Offcanvas.getInstance(el); if (instance) { instance.hide(); } }); }); });
 			document.addEventListener('DOMContentLoaded', function() {
-				document.getElementById('currentYear').textContent = new Date().getFullYear();
+				
 				const copyApaBtn = document.getElementById('copyApaBtn');
 
 				if (copyApaBtn) {

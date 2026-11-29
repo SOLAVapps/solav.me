@@ -10,7 +10,7 @@
 		{
 			"id": "GEN-001",
 			"question": "What is SOLAV Journal?",
-			"answer": "SOLAV Journal is a peer-reviewed, open-access academic journal that publishes interdisciplinary applied futures research that bridge theory and practice.",
+			"answer": "SOLAV Journal is a peer-reviewed, open-access academic journal that publishes interdisciplinary applied research that bridge theory and practice.",
 			"links": ["https://solav.me"]
 		},
 		{
@@ -172,7 +172,7 @@
 		{
 			"id": "APC-004",
 			"question": "Are APC waivers available?",
-			"answer": "Yes. SOLAV considers APC waiver requests from authors from low-income regions, special circumstances, and institutional agreements as described on the APC page. Eligibility does not guarantee approval.",
+			"answer": "Authors may request a full or partial APC waiver. Requests are assessed individually under the published eligibility criteria and available budget. A waiver is not automatic or guaranteed; authors must receive a written decision before publication.",
 			"links": ["https://solav.me/apc"]
 		},
 		{
@@ -190,19 +190,18 @@
 		{
 			"id": "APC-007",
 			"question": "Can students receive APC waivers?",
-			"answer": "Students and early-career researchers may be considered for partial or full waivers with verification documentation subject to editorial approval.",
+			"answer": "Students and early-career researchers may request discretionary waivers with supporting documentation. These requests are assessed individually and are not guaranteed. Written approval must be received before publication.",
 			"links": ["https://solav.me/apc"]
 		}
 		]
 	},
-
 	{
 		"section": "Peer Review Process",
 		"questions": [
 		{
 			"id": "REV-001",
 			"question": "What type of peer review does SOLAV use?",
-			"answer": "SOLAV applies a rigorous single-blind peer review process in which reviewers know author identities but authors do not know reviewer identities, to ensure impartial evaluation while promoting reviewer accountability.",
+			"answer": "Research articles and review articles normally receive single-anonymous (single-blind) peer review by at least two independent external reviewers selected manually by handling editors. Author-suggested reviewers may be considered but are independently vetted. AI tools are not used for reviewer matching or invitation. Supplementary materials are reviewed only when directly relevant to verifying findings. Review reports remain anonymous and unpublished. Editorials, corrections, and announcements receive internal editorial review rather than external peer review; the review type is specified on each article's landing page.",
 			"links": ["https://solav.me/review"]
 		},
 		{
@@ -214,14 +213,14 @@
 		{
 			"id": "REV-003",
 			"question": "How long does the peer review process take?",
-			"answer": "The median peer review cycle is 4-6 weeks (median). Timelines vary depending on reviewer availability and manuscript complexity.",
+			"answer": "Review times vary by manuscript complexity and reviewer availability. SOLAV will publish a median only when it can be supported by a defined reporting period and complete data.",
 			"links": ["https://solav.me/review"]
 		},
 		{
-			"id": "REV-004",
-			"question": "Can authors suggest reviewers?",
-			"answer": "Yes. Authors may recommend qualified reviewers, subject to editorial approval and conflict of interest screening.",
-			"links": ["https://solav.me/guidelines", "https://solav.me/review"]
+			"id": "REV-005",
+			"question": "What happens if reviewers disagree?",
+			"answer": "When reviewer opinions diverge, the Handling Editor evaluates the reports and formulates a recommendation. The Editor-in-Chief then makes the final editorial decision based on academic merit, reviewer rationale, and the Handling Editor's assessment. If additional clarity is needed, the Editor-in-Chief may seek an additional independent review before deciding.",
+			"links": ["https://solav.me/review"]
 		},
 		{
 			"id": "REV-005",
@@ -244,7 +243,7 @@
 		{
 			"id": "EDIT-001",
 			"question": "What editorial decisions are possible?",
-			"answer": "Decisions include acceptance, minor revision, major revision, resubmission, or rejection.",
+			"answer": "All decisions are made by the Editor-in-Chief following evaluation of Handling Editor recommendations and external reviewer reports. When the Editor-in-Chief is conflicted or unavailable, an independent delegated senior editor exercises final decision authority.",
 			"links": ["https://solav.me/review"]
 		},
 		{
@@ -466,8 +465,8 @@
 		{
 			"id": "IND-004",
 			"question": "How can libraries integrate SOLAV into their catalogs?",
-			"answer": "Libraries may use OAI-PMH harvesting, MARC conversion, and direct metadata feeds provided by SOLAV.",
-			"links": ["https://solav.me/oai-pmh"]
+			"answer": "Libraries may harvest oai_dc metadata via our OAI-PMH endpoint. Additionally, MARC21-tagged metadata files are preserved as static deposits in the Internet Archive for each article, enabling future manual import or conversion.",
+			"links": ["https://solav.me/oai-pmh", "https://archive.org/details/@solav_journal"]
 		},
 		{
 			"id": "IND-005",
@@ -496,19 +495,19 @@
 		{
 			"id": "OAI-002",
 			"question": "Which metadata formats are supported?",
-			"answer": "SOLAV supports Dublin Core and other standard metadata formats as specified on the OAI-PMH page.",
+			"answer": "The currently documented metadata format is oai_dc (unqualified Dublin Core). Additional formats should be listed only if returned by ListMetadataFormats on the live endpoint.",
 			"links": ["https://solav.me/oai-pmh"]
 		},
 		{
 			"id": "OAI-003",
 			"question": "What OAI-PMH verbs are implemented?",
-			"answer": "SOLAV supports standard verbs including Identify, ListRecords, GetRecord, ListSets, and ListIdentifiers.",
+			"answer": "OAI-PMH 2.0 defines six verbs: Identify, ListMetadataFormats, ListSets, ListIdentifiers, ListRecords, and GetRecord. SOLAV claims support only for the verbs successfully tested on its live production endpoint.",
 			"links": ["https://solav.me/oai-pmh"]
 		},
 		{
 			"id": "OAI-004",
 			"question": "Are resumption tokens supported?",
-			"answer": "Yes. Large metadata sets are delivered using resumption tokens for efficient harvesting.",
+			"answer": "Resumption tokens are supported only if a multi-page ListRecords or ListIdentifiers request to the production endpoint returns and successfully accepts a resumptionToken. Consult the live endpoint test results for current support.",
 			"links": ["https://solav.me/oai-pmh"]
 		},
 		{
@@ -544,7 +543,7 @@
 		{
 			"id": "CIT-004",
 			"question": "Does SOLAV provide DOIs?",
-			"answer": "Yes. All published articles receive permanent DOIs via Zenodo (CERN), a CoreTrustSeal-certified repository, ensuring persistent citation and long-term accessibility.",
+			"answer": "Where an article has a corresponding Zenodo deposit, the repository record has a Zenodo-assigned DOI. This identifies the repository deposit, not a DOI assigned by SOLAV Journal as publisher. A Zenodo deposit is not a substitute for the journal’s own registered publisher DOI or ISSN.",
 			"links": ["https://solav.me/about"]
 		}
 		]
@@ -556,19 +555,19 @@
 		{
 			"id": "ARCH-001",
 			"question": "How are SOLAV articles preserved long-term?",
-			"answer": "Articles are preserved using redundant storage systems, permanent URLs, and controlled backup policies.",
+			"answer": "SOLAV links each published article to its corresponding repository record where a deposit exists. Repository-level preservation and availability are governed by the repository’s published policies.",
 			"links": ["https://solav.me/archiving"]
 		},
 		{
 			"id": "ARCH-002",
 			"question": "What backup strategies are used?",
-			"answer": "SOLAV maintains multiple backups, geographically distributed storage, and routine integrity checks.",
+			"answer": "The journal publishes a backup schedule only where it can verify the schedule and the location of the backup copies. No journal-managed geographic replication or backup frequency is claimed here unless documented.",
 			"links": ["https://solav.me/archiving"]
 		},
 		{
 			"id": "ARCH-003",
 			"question": "Are archived articles protected from link rot?",
-			"answer": "Yes. Persistent identifiers and internal archival systems minimize the risk of broken links.",
+			"answer": "Persistent identifiers reduce the risk of link rot but do not guarantee that every web page will remain available indefinitely. Use the DOI or archive link shown on the individual article record.",
 			"links": ["https://solav.me/archiving"]
 		},
 		{
@@ -580,7 +579,7 @@
 		{
 			"id":  "ARCH-005 ",
 			"question": "Is data sharing mandatory for publication?",
-			"answer": "Yes. Authors must deposit data in a public repository and include a Data Availability Statement. Exemptions are granted for privacy, legal, or ethical constraints with justification.",
+			"answer": "Every research article must include a Data Availability Statement. Where lawful, ethical, safe, and consistent with participant consent and third-party rights, underlying data, code, materials, and protocols should be deposited in an appropriate repository and linked from the article. Where sharing is restricted or impossible, the statement must explain the reason and any controlled-access route. No author should disclose confidential, personal, security-sensitive, or legally restricted data.",
 			"links": ["https://solav.me/guidelines", "https://solav.me/ethics"]
 		},
 		{
@@ -593,13 +592,13 @@
 			"id": "ARCH-007",
 			"question": "What license should be applied to shared data?",
 			"answer": "CC0 (Public Domain Dedication) or CC BY 4.0 are recommended to maximize reuse. Restrictions must be justified in the Data Availability Statement.",
-			"links ": ["https://solav.me/access"]
+			"links": ["https://solav.me/access"]
 		},
 		{
-		"id": "ARCH-008",
-		"question": "How does SOLAV ensure long-term preservation of articles and metadata?",
-		"answer": "SOLAV employs a triple-redundancy 'LOCKSS' (Lots of Copies Keep Stuff Safe) strategy. Every article receives a permanent DOI via Zenodo (CERN). Additionally, all PDFs and structured metadata files (XML, BibTeX, MARC21, RIS) are permanently deposited in the Internet Archive (archive.org). Finally, our OAI-PMH endpoint ensures continuous harvesting by global networks like CORE, BASE, and OpenAlex.",
-		"links": ["https://solav.me/archiving", "https://archive.org/details/@solav_journal"]
+			"id": "ARCH-008",
+			"question": "What metadata formats are preserved long-term?",
+			"answer": "Each article's metadata is preserved in multiple formats including Dublin Core XML, BibTeX, RIS, and MARC21. These files are stored as static deposits in the Internet Archive alongside the PDF, ensuring future accessibility regardless of platform changes.",
+			"links": ["https://archive.org/details/@solav_journal"]
 		}
 		]
 	},
@@ -628,7 +627,7 @@
 		{
 			"id": "REPO-004",
 			"question": "Must repository records link back to SOLAV?",
-			"answer": "Yes. Repository records should include links to the official SOLAV publication page.",
+			"answer": "Yes. Repository records should include linksto the official SOLAV publication page.",
 			"links": ["https://solav.me/access"]
 		}
 		]
@@ -759,7 +758,7 @@
 		},
 		{
 			"id": "TECH-004",
-			"question": "How do I report broken links or errors?",
+			"question": "How do I report broken linksor errors?",
 			"answer": "Technical issues should be reported via the contact information on the About or Submit pages.",
 			"links": ["https://solav.me/about", "https://solav.me/submit"]
 		},

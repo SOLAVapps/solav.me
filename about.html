@@ -28,7 +28,7 @@
 		<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 		<link href="/css/swiper.css" rel="stylesheet">
-		<link href="/css/style.css?v=20261122" rel="stylesheet">
+		<link href="/css/style.css?v=20261129" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 		<script>
 		!function(){const e=localStorage.getItem("theme"),t=window.matchMedia("(prefers-color-scheme: dark)").matches,n=e||(t?"dark":"light");document.documentElement.setAttribute("data-bs-theme",n),"undefined"!=typeof document&&document.addEventListener("DOMContentLoaded",(function(){const e=document.getElementById("theme-mode");e&&(e.checked="dark"===n,e.addEventListener("change",(function(){const e=this.checked?"dark":"light";document.documentElement.setAttribute("data-bs-theme",e),localStorage.setItem("theme",e)})))}))}();
@@ -372,7 +372,15 @@
 							</div>
 							<div>
 								<h2 class="h3 mb-1">Technical Infrastructure</h2>
-								<p class="text-muted mb-0">SOLAV Journal utilizes a custom-built static publishing architecture hosted on secure cloud infrastructure. This approach enhances security by reducing attack surfaces common in traditional content management systems, ensures rapid global access via CDN, and maintains full editorial independence without third-party software dependencies. All metadata protocols (OAI-PMH, DOI) comply with international indexing standards.</p>
+								<p class="mb-2">
+									SOLAV Journal utilizes a custom-built static publishing architecture hosted on secure cloud infrastructure. This approach enhances security by reducing attack surfaces common in traditional content management systems, ensures rapid global access via CDN, and maintains full editorial independence without third-party software dependencies. All metadata protocols (OAI-PMH, DOI) comply with international indexing standards.
+								</p>
+								<div class="alert alert-light py-2 px-3 mb-3">
+									<small class="text-muted d-block fw-semibold mb-1">Platform Intellectual Property</small>
+									<p class="mb-0 small">
+										The website design, underlying software architecture, original site content, and technical documentation are the exclusive intellectual property of Leothar Company. Website and platform content © Leothar Company 2025-2026.
+									</p>
+								</div>
 							</div>
 						</div>
 					</div>
@@ -468,7 +476,7 @@
 										<img src="/images/zenodo-icon-blue.svg" alt="Zenodo repository archive" class="img-fluid" style="max-height:40px;">
 									</div>
 									<span class="d-block fw-bold text-nav mt-2">Zenodo</span>
-									<small class="text-muted d-block" style="font-size:0.7rem;">CoreTrustSeal Archive</small>
+									<small class="text-muted d-block" style="font-size:0.7rem;">Open Digital Archive</small>
 								</a>
 							</div>
 							<div class="col text-center">
@@ -479,7 +487,7 @@
 										<img src="/images/internet_archive_logo.svg" alt="Internet Archive permanent preservation" class="img-fluid" style="max-height:40px;">
 									</div>
 									<span class="d-block fw-bold text-nav mt-2">Internet Archive</span>
-									<small class="text-muted d-block" style="font-size:0.7rem;">Permanent Vault</small>
+									<small class="text-muted d-block" style="font-size:0.7rem;">Digital library</small>
 								</a>
 							</div>
 							<div class="col text-center">
@@ -567,7 +575,7 @@
 											</div>
 											<h4 class="h5 mb-3">Ethical Excellence</h4>
 											<p class="mb-0">Rigorous peer review and adherence to COPE guidelines ensure research integrity and credibility.</p>
-											<p class="mb-0">SOLAV adheres to the Committee on Publication Ethics (COPE) Core Practices.</p>
+											<p class="mb-0">SOLAV Journal aligns its editorial and publication-ethics policies with the <a href="https://doaj.org/apply/transparency/" target="_blank" rel="noopener">Principles of Transparency and Best Practice in Scholarly Publishing (Version 5, October 2026)</a>, developed jointly by COPE, DOAJ, OASPA, and WAME, and with relevant topic-specific COPE guidance.</p>
 										</div>
 									</div>
 								</div>
@@ -600,7 +608,7 @@
 									<i class="bi bi-speedometer2 fs-1 text-primary"></i>
 								</div>
 								<h4 class="h5 mb-3">Fast & Fair Review</h4>
-								<p class="mb-0">Single-blind peer review with <strong>4-6 week</strong> median decision time. Constructive feedback from interdisciplinary experts.</p>
+								<p class="mb-0">Single-blind review. Review duration varies; current median performance statistics are not published.</p>
 							</div>
 						</div>
 						<div class="col-md-6 col-lg-3">
@@ -657,7 +665,7 @@
 											<span class="h3 mb-0 text-primary fw-bold">2</span>
 										</div>
 										<h4 class="h5 mb-3">Peer Review</h4>
-										<p class="mb-0">Single-blind review. Median <strong>4-6 weeks (median)</strong> to first decision.</p>
+										<p class="mb-0">Single-blind review. Review duration varies; current median performance statistics are not published. Constructive feedback from interdisciplinary experts.</p>
 									</div>
 								</div>
 								<div class="col-md-4">
@@ -1007,8 +1015,8 @@
 												<i class="bi bi-archive fs-lg" data-bs-toggle="tooltip" data-bs-title="Archived &amp; preserved in"></i>
 											</div>
 											<div class="footer-pill__icons p-1 pb-1 ps-2 pe-3">
-												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Permanent archive via Zenodo (CERN), CoreTrustSeal-certified"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
-												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Permanent, censorship-resistant digital preservation via the Internet Archive"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
+												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Zenodo repository records for deposited articles"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
+												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Internet Archive collection"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
 												<a href="https://osf.io/2yskf/" target="_blank" rel="noopener" title="Metadata &amp; supplemental preservation via OSF"><img src="/images/osf-logo.svg" alt="OSF"></a>
 											</div>
 										</div>
@@ -1038,10 +1046,11 @@
 							</div>
 						</div>
 						<div class="col-md-6 order-md-1" id="footer-info">
-							<p class="mb-0">
+							<p class="mb-0 small">
 								<strong>Your privacy matters</strong>. Essential cookies enable core functionality. Analytics cookies are disabled until explicit consent is given via <a href="#" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover" data-bs-toggle="modal" data-bs-target="#privacyModal" data-activate-tab="cookiesTab">Cookie Preferences</a>.
-								<br><strong>Platform Infrastructure:</strong> Proprietary Static Publishing Architecture developed by Leothar Company.
-								<br>&copy; <span id="currentYear"></span> SOLAV Journal. This is an open access journal distributed under the 
+        						<br><span class="fw-semibold">Articles:</span> Open access under 
+        						<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" class="text-decoration-none">CC BY 4.0</a>. Authors retain copyright.
+								<br><span class="fw-semibold">Platform:</span> Website design, software &amp; site content © Leothar Company 2025–2026. All rights reserved.
 								<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover">CC BY 4.0</a>.
 								<ul class="list-inline col-12 p-0 m-0 pt-2">
 									<li class="list-inline-item p-0 m-0"><a href="/privacy" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover link-offset-2">Privacy Policy</a><span class="text-primary p-0 m-0 px-2">●</span></li>
@@ -1057,9 +1066,9 @@
 	
 		<script src="/js/jarallax.js"></script>
 		<script src="/js/swiper.js"></script>
-		<script src="/js/js.js?v=20260311"></script>
+		<script src="/js/js.js?v=20261129"></script>
 		<script>
-			document.getElementById('currentYear').textContent = new Date().getFullYear();
+			
 			(() => {
 				'use strict';
 				const getStoredTheme = () => localStorage.getItem('theme');

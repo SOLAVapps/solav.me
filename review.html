@@ -28,7 +28,7 @@
 		<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 		<link href="/css/swiper.css" rel="stylesheet">
-		<link href="/css/style.css?v=20261122" rel="stylesheet">
+		<link href="/css/style.css?v=20261129" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 		<script>
 		!function(){const e=localStorage.getItem("theme"),t=window.matchMedia("(prefers-color-scheme: dark)").matches,n=e||(t?"dark":"light");document.documentElement.setAttribute("data-bs-theme",n),"undefined"!=typeof document&&document.addEventListener("DOMContentLoaded",(function(){const e=document.getElementById("theme-mode");e&&(e.checked="dark"===n,e.addEventListener("change",(function(){const e=this.checked?"dark":"light";document.documentElement.setAttribute("data-bs-theme",e),localStorage.setItem("theme",e)})))}))}();
@@ -237,10 +237,13 @@
 								</p>
 								<div class="alert alert-primary mt-4" role="alert">
 									<h5 class="alert-heading"><i class="bi bi-clock-history me-2"></i>Average Review Timeline</h5>
-									<p class="mb-0">From submission to first decision: <strong> 4-6 weeks (median)</strong> | From acceptance to publication: <strong>5-7 business days</strong>. We prioritize timely decisions while maintaining thorough evaluation.</p>
+									<p class="mb-0">From submission to first decision: Time to first decision varies by manuscript, reviewer availability, and revision requirements. SOLAV Journal does not publish a median until it has been calculated from a defined reporting period and a complete set of eligible submissions. From acceptance to publication: 5-7 business days. We prioritize timely decisions while maintaining thorough evaluation.</p>
 								</div>
 								<div class="alert alert-success mt-4" role="alert">
 									<i class="bi bi-lightbulb me-2"></i>Editorial decisions at SOLAV Journal are independent of authors’ institutional affiliation, geographic location, or professional status. Submissions from independent scholars are evaluated under the same standards and procedures as all other manuscripts.
+								</div>
+								<div class="alert alert-warning mt-4" role="alert">
+									<i class="bi bi-megaphone me-2"></i><strong>Current policy:</strong> single-anonymous (single-blind) review, effective <strong>2025-04-03</strong>. Before 2025-04-03, SOLAV Journal used double-blind review.
 								</div>
 							</div>
 						</section>
@@ -268,7 +271,7 @@
 													<span class="h4 mb-0 text-primary fw-bold">2</span>
 												</div>
 												<h4 class="h5">Reviewer Assignment</h4>
-												<p class="mb-0 small">Matching with 2-3 expert reviewers based on interdisciplinary relevance.</p>
+												<p class="mb-0 small">Matching with at least two independent external reviewers based on subject expertise and absence of conflicts. Reviewers are selected from outside the editorial office handling the submission. Additional reviewers may be sought if initial reports are conflicting or insufficient.</p>
 											</div>
 										</div>
 										<div class="col-md-6 col-lg-4">
@@ -277,7 +280,7 @@
 													<span class="h4 mb-0 text-primary fw-bold">3</span>
 												</div>
 												<h4 class="h5">Single-blind Review</h4>
-												<p class="mb-0 small">Anonymized evaluation by reviewers within <strong>4-6 weeks (median)</strong>.</p>
+												<p class="mb-0 small">Anonymized evaluation by reviewers. Review duration varies with reviewer availability, manuscript complexity, and revision rounds.</p>
 											</div>
 										</div>
 										<div class="col-md-6 col-lg-4">
@@ -285,8 +288,8 @@
 												<div class="bg-primary bg-opacity-10 rounded-circle d-inline-flex justify-content-center align-items-center mb-3" style="min-width: 60px; min-height: 60px;">
 													<span class="h4 mb-0 text-primary fw-bold">4</span>
 												</div>
-												<h4 class="h5">Editorial Decision</h4>
-												<p class="mb-0 small">Decision based on reviewer recommendations and editorial assessment.</p>
+												<h4 class="h5">Editorial Recommendation & Final Decision</h4>
+												<p class="mb-0 small">The Handling Editor evaluates external reviewer reports and formulates a recommendation. The Editor-in-Chief reviews this recommendation alongside the manuscript and makes the final editorial decision. When the Editor-in-Chief is conflicted or unavailable, an independent delegated senior editor assumes this final decision-making authority to ensure impartiality.</p>
 											</div>
 										</div>
 										<div class="col-md-6 col-lg-4">
@@ -326,13 +329,10 @@
 								<div class="col-md-6">
 									<div class="card h-100 bg-light shadow-lg rounded-3 border border-opacity-10">
 										<div class="card-body p-4">
-											<h3 class="h4 mb-3"><i class="bi bi-eye-slash text-primary me-2"></i>Single-blind Policy</h3>
-											<ul class="mb-0">
-												<li>Reviewers see author names and any disclosed affiliations. Independent researchers without institutional affiliations are evaluated solely on manuscript quality, no affiliation information is fabricated or inferred.</li>
-												<li>Authors do not know reviewer identities</li>
-												<li>Editors manage the process with full visibility</li>
-												<li>Promotes accountability while protecting reviewers from retaliation</li>
-											</ul>
+											<h3 class="h4 mb-3"><i class="bi bi-eye-slash text-primary me-2"></i>Peer Review Policy & Practices</h3>
+											<p class="mb-3">
+												Research articles and review articles normally receive single-anonymous (single-blind) peer review by at least two independent external reviewers, subject to editorial screening. Editorials, corrections, announcements, and other non-research content receive internal editorial review by the Editor-in-Chief and Editorial Board; they do not undergo external peer review. The specific review type applied to each manuscript is clearly stated on its landing page.
+											</p>
 										</div>
 									</div>
 								</div>
@@ -341,11 +341,8 @@
 										<div class="card-body p-4">
 											<h3 class="h4 mb-3"><i class="bi bi-check2-circle text-primary me-2"></i>Quality Assurance</h3>
 											<ul class="mb-0">
-												<li>All reviewers are active researchers in relevant fields</li>
-												<li>Minimum of 2 reviewers per manuscript</li>
-												<li>Third reviewer sought for conflicting recommendations</li>
-												<li>Editorial board provides final quality oversight</li>
-												<li>Continuous reviewer performance evaluation</li>
+												<li><strong>Review Standard:</strong> Research articles normally receive at least two independent external reviews. Reviewers are active researchers with demonstrated expertise in the manuscript’s domain and must not be members of the editorial team assigned to handle the submission. The Handling Editor evaluates reports and recommends a decision. The Editor-in-Chief makes the final editorial decision, except when conflicted or unavailable, in which case an independent delegated editor decides.</li>
+												<li><strong>Article Type Exceptions:</strong> Editorials, policy documents, and announcements undergo internal editorial review by the Editor-in-Chief and Editorial Board rather than external peer review. All other article types require external peer review.</li>
 											</ul>
 										</div>
 									</div>
@@ -366,9 +363,57 @@
 										</div>
 									</div>
 								</div>
+								<div class="col-md-6 mt-4">
+									<div class="card h-100 bg-light shadow-lg rounded-3 border border-opacity-10">
+										<div class="card-body p-4">
+											<h3 class="h4 mb-3">
+												<i class="bi bi-cpu text-primary me-2"></i>AI tools
+											</h3>
+											<p>
+												Peer reviewers must not upload a manuscript, supplementary files, reviewer reports, or confidential correspondence to a public or unapproved generative-AI system. Reviewers may use AI tools only where the journal has explicitly approved a secure service and permitted the use. Reviewers remain responsible for the accuracy and confidentiality of their reports and must disclose any permitted AI assistance to the handling editor. AI systems do not act as reviewers and may not make the review recommendation.
+											</p>
+										</div>
+									</div>
+								</div>
 							</div>
 						</section>
+						<section class="mb-5">
+							<div class="card bg-light border-0 shadow-sm mb-4">
+								<div class="card-body p-4">
+									<h4 class="h4 mb-4">Reviewer Selection & Invitation</h4>
+									<ul class="mb-0">
+										<li><strong>Who selects reviewers:</strong> Handling Editors select all reviewers based on subject expertise, publication record, geographic diversity, and absence of conflicts of interest.</li>
+										<li><strong>Author-suggested reviewers:</strong> Authors may suggest up to three potential reviewers during submission. Suggestions are considered but never guaranteed; editors independently verify eligibility and conflicts before invitation. Suggested reviewers who decline or are deemed ineligible are replaced without author notification.</li>
+										<li><strong>Automated/AI-assisted suggestions:</strong> SOLAV Journal does NOT use AI tools or automated systems to suggest, match, or invite reviewers. All reviewer identification and invitation is conducted manually by human editors.</li>
+										<li><strong>Supplementary materials review:</strong> Supplementary datasets, code, and appendices are evaluated by reviewers as part of the overall assessment when directly relevant to verifying reported findings. Standalone supplementary files without direct bearing on core conclusions may be checked for completeness but are not formally peer reviewed.</li>
+										<li><strong>Review report visibility:</strong> All review reports remain anonymous and confidential. They are NOT published alongside articles, nor are they signed by reviewers. Only the final editorial decision letter and summary feedback are shared with authors.</li>
+									</ul>
+								</div>
+							</div>
 
+							<div class="alert alert-info border-0 shadow-sm mb-3" role="alert">
+								<div class="d-flex">
+									<i class="bi bi-info-circle-fill me-3 fs-4 text-primary"></i>
+									<div>
+										<h6 class="alert-heading fw-bold mb-1 small">Transparency Note</h6>
+										<p class="mb-0 small">
+											These practices reflect SOLAV Journal's actual operational procedures as of November 2026. We do not claim adherence to templates or aspirational standards we cannot document. Editorial logs confirming reviewer count, selection rationale, and invitation dates are maintained internally and available for audit upon request.
+										</p>
+									</div>
+								</div>
+							</div>
+							<div class="alert alert-info border-0 shadow-sm mb-3" role="alert">
+								<div class="d-flex">
+									<i class="bi bi-info-circle me-3 fs-4 text-primary"></i>
+									<div>
+										<h6 class="alert-heading fw-bold mb-1 small">Editor-in-Chief Recusal During Peer Review</h6>
+										<p class="mb-0 small">
+											When the Editor-in-Chief is an author of a manuscript under review, an independent, unconflicted editor assumes full responsibility for reviewer selection, communication, and decision-making. The Editor-in-Chief has no access to confidential reviewer identities or decision deliberations for that submission and does not participate in its evaluation. This ensures complete impartiality and prevents any potential influence over the peer review process.
+										</p>
+									</div>
+								</div>
+							</div>
+						</section>
 						<section class="mb-5">
 							<h2 class="h1 mb-4">Review Criteria & Evaluation</h2>
 							
@@ -730,8 +775,8 @@
 												<i class="bi bi-archive fs-lg" data-bs-toggle="tooltip" data-bs-title="Archived &amp; preserved in"></i>
 											</div>
 											<div class="footer-pill__icons p-1 pb-1 ps-2 pe-3">
-												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Permanent archive via Zenodo (CERN), CoreTrustSeal-certified"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
-												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Permanent, censorship-resistant digital preservation via the Internet Archive"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
+												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Zenodo repository records for deposited articles"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
+												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Internet Archive collection"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
 												<a href="https://osf.io/2yskf/" target="_blank" rel="noopener" title="Metadata &amp; supplemental preservation via OSF"><img src="/images/osf-logo.svg" alt="OSF"></a>
 											</div>
 										</div>
@@ -761,10 +806,11 @@
 							</div>
 						</div>
 						<div class="col-md-6 order-md-1" id="footer-info">
-							<p class="mb-0">
+							<p class="mb-0 small">
 								<strong>Your privacy matters</strong>. Essential cookies enable core functionality. Analytics cookies are disabled until explicit consent is given via <a href="#" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover" data-bs-toggle="modal" data-bs-target="#privacyModal" data-activate-tab="cookiesTab">Cookie Preferences</a>.
-								<br><strong>Platform Infrastructure:</strong> Proprietary Static Publishing Architecture developed by Leothar Company.
-								<br>&copy; <span id="currentYear"></span> SOLAV Journal. This is an open access journal distributed under the 
+        						<br><span class="fw-semibold">Articles:</span> Open access under 
+        						<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" class="text-decoration-none">CC BY 4.0</a>. Authors retain copyright.
+								<br><span class="fw-semibold">Platform:</span> Website design, software &amp; site content © Leothar Company 2025–2026. All rights reserved.
 								<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover">CC BY 4.0</a>.
 								<ul class="list-inline col-12 p-0 m-0 pt-2">
 									<li class="list-inline-item p-0 m-0"><a href="/privacy" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover link-offset-2">Privacy Policy</a><span class="text-primary p-0 m-0 px-2">●</span></li>
@@ -780,10 +826,10 @@
 	
 		<script src="/js/jarallax.js"></script>
 		<script src="/js/swiper.js"></script>
-		<script src="/js/js.js?v=20260311"></script>
+		<script src="/js/js.js?v=20261129"></script>
 		<script>
 			document.querySelectorAll('.mobile-nav-link').forEach(function(link) { link.addEventListener('click', function() { document.querySelectorAll('.offcanvas.show').forEach(function(el) { const instance = bootstrap.Offcanvas.getInstance(el); if (instance) { instance.hide(); } }); }); });
-			document.getElementById('currentYear').textContent = new Date().getFullYear();
+			
 			(() => {
 				'use strict';
 				const getStoredTheme = () => localStorage.getItem('theme');

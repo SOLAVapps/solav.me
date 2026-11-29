@@ -27,7 +27,7 @@
 		<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 		<link href="/css/swiper.css" rel="stylesheet">
-		<link href="/css/style.css?v=20261122" rel="stylesheet">
+		<link href="/css/style.css?v=20261129" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 		<script>
 		!function(){const e=localStorage.getItem("theme"),t=window.matchMedia("(prefers-color-scheme: dark)").matches,n=e||(t?"dark":"light");document.documentElement.setAttribute("data-bs-theme",n),"undefined"!=typeof document&&document.addEventListener("DOMContentLoaded",(function(){const e=document.getElementById("theme-mode");e&&(e.checked="dark"===n,e.addEventListener("change",(function(){const e=this.checked?"dark":"light";document.documentElement.setAttribute("data-bs-theme",e),localStorage.setItem("theme",e)})))}))}();
@@ -106,7 +106,7 @@
 										<li><a href="/track" class="dropdown-item">Track Paper</a></li>
 									</ul>
 								</li>
-<li class="nav-item dropdown">
+								<li class="nav-item dropdown">
 									<a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="true">Volumes</a>
 									<div class="dropdown-menu" data-bs-popper="static">
 										<div class="d-lg-flex pt-lg-1">
@@ -193,12 +193,12 @@
 				<div class="row justify-content-center">
 					<div class="col-lg-10">
 						<h1 class="mb-4">Privacy Policy</h1>
-						<p class="text-muted mb-4">Last updated: March 04, 2026</p>
+						<p class="text-muted mb-4">Last updated: November 27, 2026</p>
 
 						<section class="mb-5">
 							<h2 class="h4 mb-3">1. Introduction</h2>
 							<p>SOLAV Journal ("we," "us," or "our") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website <a href="https://solav.me">https://solav.me</a> (the "Site"), submit manuscripts, or interact with our services.</p>
-							<p>This policy applies to all visitors, authors, reviewers, and users of SOLAV Journal services. By using our Site, you consent to the practices described in this policy.</p>
+							<p>This policy applies to visitors, authors, reviewers, and other users of SOLAV Journal services. It explains how personal data is processed. Where consent is the legal basis, we request consent before the relevant processing begins. Other processing is carried out only where another applicable legal basis exists. You may exercise the rights described below.</p>
 						</section>
 
 						<section class="mb-5">
@@ -293,40 +293,74 @@
 
 						<section class="mb-5">
 							<h2 class="h4 mb-3">6. Data Sharing and Disclosures</h2>
-							<p>We share personal information only in the following circumstances:</p>
-							<ul>
-								<li><strong>With service providers:</strong> Processors acting on our instructions (Cloudflare for security/CDN, Google for analytics/search, Zenodo for archiving)</li>
-								<li><strong>With reviewers:</strong> Author names and manuscript content during peer review (single-blind review)</li>
-								<li><strong>With publishers:</strong> Article metadata shared via OAI-PMH endpoint for harvesting by indexing services (CORE, BASE, OpenAlex)</li>
-								<li><strong>Legal requirements:</strong> When required by law, regulation, or valid legal process</li>
+							<p>We share personal information only with verified service providers acting under our instructions or as independent controllers:</p>
+							<ul class="small mb-3">
+								<li><strong>Cloudflare, Inc.</strong> provides Content Delivery Network (CDN) security, DDoS mitigation, and SSL/TLS encryption. It may process IP addresses, browser fingerprints, and request metadata for site security and performance optimization under the EU-U.S. Data Privacy Framework and Standard Contractual Clauses.</li>
+								<li><strong>Google LLC</strong> provides two distinct services: (a) Google Analytics 4 processes website traffic data, device identifiers, and interaction events solely after explicit consent for analytics purposes; (b) Google Custom Search processes search queries and referrer URLs to enable site search functionality under legitimate interest. These are separate from manuscript submission processing.</li>
+								<li><strong>CERN (Zenodo)</strong> acts as an archival repository. It processes author names, affiliations, ORCID IDs, email addresses, and full-text manuscripts for permanent scholarly preservation and DOI registration under CERN's Open Access Data Policy and EU-U.S. Data Privacy Framework certification.</li>
+								<li><strong>Google LLC (Forms)</strong> serves as the technical platform for our Online Submission Form. It processes manuscript file links, author contact details, and submission metadata solely for editorial workflow management. This processing is distinct from Google Analytics and governed by Google Workspace Terms of Service.</li>
 							</ul>
-							<p>We do not sell personal information or share it for third-party marketing purposes.</p>
-							<p>With third-party services: When you click external links (e.g., social media share buttons), you are directed to third-party platforms governed by their own privacy policies. SOLAV Journal does not control third-party data practices.</p>
+
+							<div class="alert alert-info border-0 shadow-sm mb-3" role="alert">
+								<div class="d-flex">
+									<i class="bi bi-info-circle-fill me-3 fs-4 text-primary"></i>
+									<div>
+										<h6 class="alert-heading fw-bold mb-1 small">Author-Selected Cloud Storage Services</h6>
+										<p class="mb-0 small">
+											When authors upload manuscripts to Google Drive, Dropbox, OneDrive, or similar services to generate submission links, those platforms act as <strong>independent data controllers</strong>, not SOLAV processors. Their privacy policies and data practices apply separately. SOLAV does not control, access, or assume liability for data stored in author-chosen cloud accounts prior to formal editorial receipt.
+										</p>
+									</div>
+								</div>
+							</div>
+
+							<p class="small text-muted mb-0">We do not sell personal information or share it for third-party marketing purposes. External links (e.g., social media share buttons) direct users to third-party platforms governed by their own privacy policies.</p>
 						</section>
 
 						<section class="mb-5">
 							<h2 class="h4 mb-3">7. International Data Transfers</h2>
-							<p>Your data may be transferred to and processed in countries outside the EEA, including:</p>
-							<ul>
-								<li><strong>United States:</strong> Google Analytics, Google Custom Search, Zenodo (via CERN infrastructure)</li>
-								<li><strong>European Union:</strong> Cloudflare EU data centers, Zenodo (CERN)</li>
+							<p>Your personal data may be transferred to and processed in countries outside the EEA, including:</p>
+							<ul class="small mb-3">
+								<li><strong>United States:</strong> Google Analytics 4, Google Custom Search, and Google Forms operate under the EU-U.S. Data Privacy Framework (DPF), which provides an adequacy decision for personal data transfers from the EEA to certified U.S. organizations.</li>
+								<li><strong>European Union / Switzerland:</strong> Cloudflare processes essential security and CDN data exclusively within its EU/Swiss infrastructure under Standard Contractual Clauses (SCCs) Module Two (Controller-to-Processor).</li>
+								<li><strong>Zenodo (CERN):</strong> Zenodo operates under CERN's status as an international organization governed by public international law. Personal data transferred to Zenodo for archival purposes is processed under CERN's internal data protection rules, which have been recognized by the European Commission as providing equivalent safeguards to GDPR. No SCCs or adequacy decisions apply because CERN is not subject to national jurisdiction.</li>
 							</ul>
-							<p>These transfers are safeguarded by:</p>
-							<ul>
-								<li>EU-U.S. Data Privacy Framework certification (Google)</li>
-								<li>Standard Contractual Clauses (Cloudflare)</li>
-								<li>CoreTrustSeal certification (Zenodo/CERN)</li>
-							</ul>
+							<div class="alert alert-info border-0 shadow-sm mb-3" role="alert">
+								<div class="d-flex">
+									<i class="bi bi-info-circle-fill me-3 fs-4 text-primary"></i>
+									<div>
+										<h6 class="alert-heading fw-bold mb-1 small">Transfer Mechanism Verification</h6>
+										<p class="mb-0 small">
+											All transfer mechanisms listed above reflect current legal arrangements as of March 2026. We conduct annual reviews with our data protection adviser to ensure continued compliance with Chapter V of the GDPR. Authors may request a copy of applicable SCCs or CERN data protection documentation by contacting <a href="mailto:contact@solav.me" class="alert-link">contact@solav.me</a>.
+										</p>
+									</div>
+								</div>
+							</div>
 						</section>
 
 						<section class="mb-5">
 							<h2 class="h4 mb-3">8. Data Retention</h2>
-							<ul>
-								<li><strong>Published articles:</strong> Permanently retained as part of the scholarly record (archived via Zenodo)</li>
-								<li><strong>Unpublished submissions:</strong> Retained for 3 years for editorial record-keeping</li>
-								<li><strong>Analytics data:</strong> 26 months (Google Analytics retention setting)</li>
-								<li><strong>Log data:</strong> Deleted after 30 days (Cloudflare standard retention)</li>
+							<p>We retain personal information only for as long as necessary to fulfill publishing obligations, comply with legal requirements, and preserve the scholarly record. Our retention periods vary by data category and are based on verified system configurations and COPE-aligned policies:</p>
+							<ul class="small mb-3">
+								<li><strong>Published Articles & Metadata:</strong> Permanently retained via Zenodo (CERN) and Internet Archive as part of the immutable scholarly record. Clock starts upon publication. Legal basis: Archival obligation and funder mandates.</li>
+								<li><strong>Accepted Manuscripts (Pre-Publication):</strong> Retained indefinitely alongside the published version to support corrections, retractions, and post-publication review. Clock starts upon acceptance. Stored in secure editorial archives.</li>
+								<li><strong>Rejected/Withdrawn Submissions:</strong> Deleted within 90 days of final decision unless required for ongoing misconduct investigations. Clock starts upon rejection/withdrawal notification. Legal basis: Data minimization principle (GDPR Art. 5(1)(e)).</li>
+								<li><strong>Peer Review Reports:</strong> Retained for 5 years post-publication to support editorial accountability and dispute resolution. Anonymous reviewer identities are never stored beyond the active review period. Clock starts upon article publication.</li>
+								<li><strong>Editorial Correspondence:</strong> Retained for 3 years post-decision to address author inquiries, appeals, and compliance verification. Clock starts upon final editorial decision.</li>
+								<li><strong>Google Form Submission Responses:</strong> Retained for 90 days post-final decision, then permanently deleted from Google Workspace. Accepted manuscript links are migrated to permanent archival systems before deletion. Clock starts upon final decision.</li>
+								<li><strong>Analytics Event Data (GA4):</strong> Automatically purged after 26 months per Google Analytics configuration. Clock starts upon event collection. Consent can be withdrawn at any time via cookie banner.</li>
+								<li><strong>Security & CDN Logs (Cloudflare):</strong> Retained for 72 hours per Cloudflare's standard configuration for free/pro accounts, then automatically purged. Extended retention applies only during active security incident investigations. Clock starts upon log generation.</li>
 							</ul>
+							<div class="alert alert-info border-0 shadow-sm mb-3" role="alert">
+								<div class="d-flex">
+									<i class="bi bi-info-circle-fill me-3 fs-4 text-primary"></i>
+									<div>
+										<h6 class="alert-heading fw-bold mb-1 small">Retention Verification</h6>
+										<p class="mb-0 small">
+											All retention periods above reflect actual system configurations and written policy as of March 2026. We conduct annual audits of storage provider settings to ensure compliance. Authors may request specific data deletion subject to archival and legal exceptions by contacting <a href="mailto:contact@solav.me" class="alert-link">contact@solav.me</a>.
+										</p>
+									</div>
+								</div>
+							</div>
 						</section>
 
 						<section class="mb-5">
@@ -357,7 +391,7 @@
 
 						<section class="mb-5">
 							<h2 class="h4 mb-3">11. Changes to This Policy</h2>
-							<p>We may update this Privacy Policy periodically. The "Last updated" date at the top of this page will reflect changes. Continued use of our Site after changes constitutes acceptance.</p>
+							<p>We may update this Privacy Policy periodically. The "Last updated" date at the top of this page will reflect changes. We may update this Privacy Policy when our processing practices or legal obligations change. The revised policy will be posted here with a new “Last updated” date. Where required, we will provide a separate notice or obtain consent before applying a change to optional processing.</p>
 						</section>
 
 						<section class="mb-5">
@@ -531,8 +565,8 @@
 												<i class="bi bi-archive fs-lg" data-bs-toggle="tooltip" data-bs-title="Archived &amp; preserved in"></i>
 											</div>
 											<div class="footer-pill__icons p-1 pb-1 ps-2 pe-3">
-												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Permanent archive via Zenodo (CERN), CoreTrustSeal-certified"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
-												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Permanent, censorship-resistant digital preservation via the Internet Archive"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
+												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Zenodo repository records for deposited articles"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
+												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Internet Archive collection"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
 												<a href="https://osf.io/2yskf/" target="_blank" rel="noopener" title="Metadata &amp; supplemental preservation via OSF"><img src="/images/osf-logo.svg" alt="OSF"></a>
 											</div>
 										</div>
@@ -562,10 +596,11 @@
 							</div>
 						</div>
 						<div class="col-md-6 order-md-1" id="footer-info">
-							<p class="mb-0">
+							<p class="mb-0 small">
 								<strong>Your privacy matters</strong>. Essential cookies enable core functionality. Analytics cookies are disabled until explicit consent is given via <a href="#" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover" data-bs-toggle="modal" data-bs-target="#privacyModal" data-activate-tab="cookiesTab">Cookie Preferences</a>.
-								<br><strong>Platform Infrastructure:</strong> Proprietary Static Publishing Architecture developed by Leothar Company.
-								<br>&copy; <span id="currentYear"></span> SOLAV Journal. This is an open access journal distributed under the 
+        						<br><span class="fw-semibold">Articles:</span> Open access under 
+        						<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" class="text-decoration-none">CC BY 4.0</a>. Authors retain copyright.
+								<br><span class="fw-semibold">Platform:</span> Website design, software &amp; site content © Leothar Company 2025–2026. All rights reserved.
 								<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover">CC BY 4.0</a>.
 								<ul class="list-inline col-12 p-0 m-0 pt-2">
 									<li class="list-inline-item p-0 m-0"><a href="/privacy" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover link-offset-2">Privacy Policy</a><span class="text-primary p-0 m-0 px-2">●</span></li>
@@ -581,9 +616,9 @@
 
  		<script src="/js/jarallax.js"></script>
 		<script src="/js/swiper.js"></script>
-		<script src="/js/js.js?v=20260311"></script>
+		<script src="/js/js.js?v=20261129"></script>
 		<script>
-			document.getElementById('currentYear').textContent = new Date().getFullYear();
+			
 			(() => {
 				'use strict';
 				const getStoredTheme = () => localStorage.getItem('theme');

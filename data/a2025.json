@@ -168,7 +168,7 @@
 			"name_last": "Jredeh",
 			"name": "Jredeh, Musaab",
 			"corresponding": 1,
-			"affiliation": "Independent Researcher",
+			"affiliation": "Independent Researcher, Scholarly Communication Studies",
 			"roles": ["Conceptualization", "Methodology", "Writing – Original Draft"],
 			"email": "musaab-j-2016@gmail.com",
 			"orcid": ""
@@ -210,8 +210,8 @@
 		"authors": [
 		{
 			"id": "00010082",
-			"name_first": "Rizq",
-			"name_last": "Khalil",
+			"name_first": "Khalil",
+			"name_last": "Rizq",
 			"name": "Rizq, Khalil",
 			"corresponding": 1,
 			"affiliation": "Independent Researcher, Scholarly Communication Studies",
@@ -238,7 +238,7 @@
 		"volume": "1",
 		"pages": "7-16",
 		"citation_count": 0,
-		"date": "2025-05-05",
+		"date": "2025-06-06",
 		"language": "en",
 		"license": "CC BY 4.0"
 		},{

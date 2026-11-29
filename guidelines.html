@@ -28,7 +28,7 @@
 		<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 		<link href="/css/swiper.css" rel="stylesheet">
-		<link href="/css/style.css?v=20261122" rel="stylesheet">
+		<link href="/css/style.css?v=20261129" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-RE3FS524EK"></script>
 		<script>
@@ -223,7 +223,7 @@
 						<section class="card p-2 p-lg-3 mb-5 bg-light shadow-lg rounded-3 border border-opacity-10">
 							<div class="card-body">
 								<p class="lead fs-5">
-									These guidelines provide complete instructions for preparing and submitting manuscripts to <strong>SOLAV Journal (A Scholarly Platform for Interdisciplinary Applied Futures Research)</strong>. Adherence to these guidelines is essential for efficient processing and peer review. Manuscripts that do not comply may be returned for correction before review.
+									These guidelines provide complete instructions for preparing and submitting manuscripts to <strong>SOLAV Journal (A Scholarly Platform for Interdisciplinary Applied Research)</strong>. Adherence to these guidelines is essential for efficient processing and peer review. Manuscripts that do not comply may be returned for correction before review.
 								</p>
 								<div class="alert alert-primary mt-4" role="alert">
 									<h5 class="alert-heading"><i class="bi bi-lightbulb me-2"></i>Key Features of SOLAV's Process</h5>
@@ -231,8 +231,7 @@
 										<li><strong>Continuous Publication:</strong> No issue-based delays; articles published as soon as ready</li>
 										<li><strong>Interdisciplinary Focus:</strong> We welcome work bridging traditional field boundaries</li>
 										<li><strong>Open Science:</strong> CC BY 4.0 license with support for open data and code</li>
-										<li><strong>Rapid Review:</strong> Target initial decision within 4-6 weeks (median)</li>
-										<li><strong>Long-term Preservation:</strong> All articles receive permanent DOIs via Zenodo (CERN), a CoreTrustSeal-certified repository.</li>
+										<li><strong>Long-term Preservation:</strong> Where an article has a corresponding <a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener">Zenodo</a> deposit, the repository record has a Zenodo-assigned DOI. This identifies the repository deposit, not a DOI assigned by SOLAV Journal as publisher. A Zenodo deposit is not a substitute for the journal’s own registered publisher DOI or ISSN.</li>
 									</ul>
 								</div>
 							</div>
@@ -361,11 +360,11 @@
 											<h3 class="h4 mb-3"><i class="bi bi-code-slash text-primary me-2"></i>Special Elements</h3>
 											<ul class="mb-0">
 												<li><strong>Equations:</strong> Use MathType or Equation Editor, numbered consecutively</li>
-												<li><strong>Code/Data:</strong> Must be deposited in a trusted public repository (e.g., Zenodo, Figshare, GitHub) with a persistent identifier (DOI/URL). Proprietary formats should be accompanied by open-format equivalents where possible.</li>
+												<li><strong>Code/Data:</strong> Deposit research data and code in a trusted repository when lawful and ethically permissible. Where public sharing is restricted, explain why and provide controlled access where feasible. Proprietary data and software must be accompanied by sufficient methods, metadata, or permitted alternatives to assess the work.</li>
 												<li><strong>Units:</strong> SI units; exceptions must be justified</li>
 												<li><strong>Abbreviations:</strong> Define at first use</li>
 												<li><strong>Scientific Names:</strong> Italics for genus and species at first mention</li>
-												<li><strong>Keywords:</strong> 5-8 relevant terms for indexing</li>
+												<li><strong>Keywords:</strong> 5-10 relevant terms for indexing</li>
 											</ul>
 										</div>
 									</div>
@@ -391,7 +390,7 @@
 												<li><strong>Corresponding Author:</strong> Mark with an asterisk (*) and provide full contact details.</li>
 												<li><strong>ORCID IDs:</strong> Optional but strongly encouraged for all authors. Register at <a href="https://orcid.org" target="_blank">orcid.org</a>.</li>
 												<li><strong>Abstract:</strong> Structured (Objective, Methods, Results, Conclusion) or unstructured, depending on the article type.</li>
-												<li><strong>Keywords:</strong> 5–8 terms, including both disciplinary and interdisciplinary keywords.</li>
+												<li><strong>Keywords:</strong> 5–10 terms, including both disciplinary and interdisciplinary keywords.</li>
 											</ul>
 											<p><em>Note:</em> While affiliations and ORCID IDs are not mandatory, we encourage authors to register for an ORCID to enhance the visibility and attribution of their work.</p>
 										</div>
@@ -428,11 +427,33 @@
 											<ul>
 												<li><strong>Acknowledgments:</strong> Funding sources, technical assistance, etc.</li>
 												<li><strong>Conflict of Interest:</strong> Declare all potential conflicts or state "None declared"</li>
-												<li><strong>Data Availability Statement (Mandatory):</strong>A dedicated section titled "Data Availability" must be included before References. Authors must state where data supporting results can be accessed (e.g., repository name and DOI/URL) or justify why data cannot be shared (e.g., privacy, legal, ethical restrictions).</li>
+												<li><strong>Data Availability Statement (Mandatory):</strong> Include a section titled “Data Availability” before References. State whether data were generated or analysed and, where sharing is lawful and ethically permissible, identify the repository and persistent link. If data cannot be made public, explain the restriction and describe controlled access where feasible. If no new data were generated or analysed, state this.</li>
 												<li><strong>Author Contributions:</strong> Credit taxonomy recommended (conceptualization, methodology, etc.)</li>
 												<li><strong>References:</strong> IEEE-style numbered citations</li>
 												<li><strong>Supplementary Material:</strong> Listed with brief descriptions</li>
 											</ul>
+										</div>
+									</div>
+								</div>
+								<div class="accordion-item bg-light border-opacity-10">
+									<h2 class="accordion-header">
+										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#Versioning">
+											Article Versioning &amp; Labels
+										</button>
+									</h2>
+									<div id="Versioning" class="accordion-collapse collapse" data-bs-parent="#structureAccordion">
+										<div class="accordion-body">
+											<p class="small mb-3">
+												SOLAV Journal identifies article versions distinctly in accordance with <a href="https://www.niso.org/publications/rp-8-2026" target="_blank" rel="noopener">NISO RP-8-2026</a>:
+											</p>
+											<ul class="small mb-3">
+												<li><strong>Submitted Version / Preprint:</strong> The manuscript as initially submitted or posted to a preprint server prior to peer review.</li>
+												<li><strong>Accepted Manuscript (AM):</strong> The peer-reviewed version accepted for publication, prior to copyediting, typesetting, and final formatting.</li>
+												<li><strong>Version of Record (VoR):</strong> The final, published article with all editorial enhancements, assigned DOI, and permanent URL on solav.me. This is the definitive citable version.</li>
+											</ul>
+											<p class="small text-muted mb-0">
+												Any post-publication correction, erratum, or retraction is documented directly in the VoR record with clear labeling and linkage to the original version. Authors may self-archive the AM immediately upon acceptance; the VoR becomes available upon formal publication.
+											</p>
 										</div>
 									</div>
 								</div>
@@ -565,24 +586,70 @@
 						</section>
 
 						<section id="dataSharing" class="mb-5">
-							<h2 class="h1 mb-4">7. Data Sharing & Reproducibility</h2>
+							<h2 class="h1 mb-4">7. Data Availability & Sharing Policy</h2>
 							
 							<div class="card bg-light shadow-lg rounded-3 border border-opacity-10">
 								<div class="card-body p-4">
-									<p>SOLAV Journal requires authors to share research data underlying publications to support reproducibility. A <strong>Data Availability Statement</strong> is mandatory in all empirical articles.</p>
+									<p>Every research article must include a Data Availability Statement. Where lawful, ethical, safe, and consistent with participant consent and third-party rights, underlying data, code, materials, and protocols should be deposited in an appropriate repository and linked from the article. Where sharing is restricted or impossible, the statement must explain the reason and any controlled-access route. No author should disclose confidential, personal, security-sensitive, or legally restricted data.</p>
+									<div class="alert alert-info border-0 shadow-sm mb-3" role="alert">
+										<div class="d-flex">
+											<i class="bi bi-info-circle-fill me-3 fs-4 text-primary"></i>
+											<div>
+												<h6 class="alert-heading fw-bold mb-1 small">Acceptable DAS Formulations</h6>
+												<ul class="mb-0 small">
+													<li><strong>Public Deposit:</strong> "Data available at [Repository Name] under DOI [DOI]."</li>
+													<li><strong>Controlled Access:</strong> "Data available upon request from [Author/Institution] subject to [Ethics/Licensing] agreement."</li>
+													<li><strong>Restricted:</strong> "Data cannot be shared publicly due to [Specific Reason]; summary statistics available in Supplementary Material."</li>
+													<li><strong>N/A:</strong> "No new data were generated or analyzed in this study."</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<p class="small text-muted mb-0">
+										<strong>Recommended Repositories:</strong> Zenodo (preferred for SOLAV integration), Figshare, Dryad, ORKG, or discipline-specific trusted archives. Controlled-access repositories (e.g., dbGaP, EGA) are acceptable when justified by ethics, law, or third-party rights.
+									</p>
+								</div>
+							</div>
+						</section>
+
+						<section id="dataSharing" class="mb-5">
+							<h2 class="h1 mb-4">8. Machine Readability & TDM Compliance</h2>
+							
+							<div class="card bg-light shadow-lg rounded-3 border border-opacity-10">
+								<div class="card-body p-4">
+									<p class="mb-3">
+										All SOLAV articles are published in formats optimized for text and data mining (structured HTML, XML metadata, PDF). By publishing under CC BY 4.0, authors consent to machine processing of their work within the bounds of that license. Authors retain the right to object to specific commercial AI training uses if such use violates applicable law or ethical norms, but cannot restrict lawful TDM activities permitted by CC BY 4.0. Metadata harvesting via OAI-PMH includes machine-readable fields specifically designed for AI-assisted discovery and analysis.
+									</p>
 									<ul class="mb-0">
-										<li><strong>Requirement:</strong> Deposit data and supplemental materials in a trusted public repository. **Zenodo** is highly recommended as it integrates seamlessly with SOLAV's archival DOI system. Alternative trusted repositories include Figshare, Dryad, or discipline-specific repositories.</li>
-										<li><strong>Recommended Platforms:</strong> We highly recommend <a href="https://www.orkg.org" target="_blank" rel="noopener noreferrer">ORKG (Open Research Knowledge Graph)</a> for registering datasets, software, and structured methodological protocols, alongside Zenodo or Figshare. ORKG enhances the machine-readability and reproducibility of your applied research.</li>
-										<li><strong>License:</strong> Data should be licensed under CC0 or CC BY 4.0 where possible to maximize reuse.</li>
-										<li><strong>Exemptions:</strong> Data sharing may be waived for privacy, legal, or ethical reasons (must be explicitly justified in the Data Availability Statement).</li>
-										<li><strong>Verification:</strong> Editors may request access to data during peer review to verify findings.</li>
+										<li><strong>Permitted:</strong> Automated extraction of text, figures, tables, and metadata for research, education, and non-commercial AI development under CC BY 4.0.</li>
+										<li><strong>Required:</strong> Full attribution to original authors and SOLAV Journal in any derived dataset or model documentation.</li>
+										<li><strong>Prohibited:</strong> Using extracted content to create competing publications or services that misrepresent authorship or violate license terms.</li>
+									</ul>
+								</div>
+							</div>
+						</section>
+
+						<section id="dataSharing" class="mb-5">
+							<h2 class="h1 mb-4">9. Generative AI Use Policy</h2>
+							
+							<div class="card bg-light shadow-lg rounded-3 border border-opacity-10">
+								<div class="card-body p-4">
+									<p class="mb-3">
+										SOLAV Journal requires full transparency regarding generative AI use in manuscript preparation. Authors must disclose any AI tool that materially contributed to text, analysis, images, code, or research design, including specific tool/model name, version, purpose, and confirmation of human verification. AI systems cannot be listed as authors. Authors retain full responsibility for accuracy, citations, originality, privacy, and regulatory compliance of all AI-assisted content.
+									</p>
+									<ul class="mb-3">
+										<li><strong>Mandatory Disclosure:</strong> Tool/model + purpose + human verification statement required for material AI contributions</li>
+										<li><strong>Author Responsibility:</strong> Human authors remain solely accountable for all content, regardless of AI assistance level</li>
+										<li><strong>No AI Authorship:</strong> AI tools/systems cannot be credited as authors or co-authors under any circumstances</li>
+										<li><strong>Confidentiality Protection:</strong> Editors and reviewers must not upload confidential manuscripts, reviewer reports, or author data to public AI systems without explicit authorization and documented safeguards</li>
+										<li><strong>Copyediting Exception:</strong> Standard grammar/spell-checking and translation tools do not require disclosure unless they materially alter meaning or introduce substantive changes</li>
 									</ul>
 								</div>
 							</div>
 						</section>
 
 						<section class="mb-5">
-							<h2 class="h1 mb-4">8. Pre-Submission Checklist</h2>
+							<h2 class="h1 mb-4">10. Pre-Submission Checklist</h2>
 							
 							<div class="card bg-light shadow-lg rounded-3 border border-opacity-10">
 								<div class="card-body p-4">
@@ -619,8 +686,8 @@
 										<label class="form-check-label" for="check8">Cover letter explains interdisciplinary nature (if applicable)</label>
 									</div>
 									<div class="form-check mb-3">
-										<input class="form-check-input" type="checkbox" id="check8">
-										<label class="form-check-label" for="check8">APC waiver request submitted (if applicable) with required documentation</label>
+										<input class="form-check-input" type="checkbox" id="check9">
+										<label class="form-check-label" for="check9">APC waiver request submitted (if applicable) with required documentation</label>
 									</div>
 									
 									<div class="text-center mt-4">
@@ -799,8 +866,8 @@
 												<i class="bi bi-archive fs-lg" data-bs-toggle="tooltip" data-bs-title="Archived &amp; preserved in"></i>
 											</div>
 											<div class="footer-pill__icons p-1 pb-1 ps-2 pe-3">
-												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Permanent archive via Zenodo (CERN), CoreTrustSeal-certified"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
-												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Permanent, censorship-resistant digital preservation via the Internet Archive"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
+												<a href="https://zenodo.org/communities/solav" target="_blank" rel="noopener" title="Zenodo repository records for deposited articles"><img src="/images/zenodo-icon-blue.svg" alt="Zenodo"></a>
+												<a href="https://archive.org/details/@solav_journal" target="_blank" rel="noopener" title="Internet Archive collection"><img src="/images/internet_archive_icon.svg" alt="Internet Archive"></a>
 												<a href="https://osf.io/2yskf/" target="_blank" rel="noopener" title="Metadata &amp; supplemental preservation via OSF"><img src="/images/osf-logo.svg" alt="OSF"></a>
 											</div>
 										</div>
@@ -830,10 +897,11 @@
 							</div>
 						</div>
 						<div class="col-md-6 order-md-1" id="footer-info">
-							<p class="mb-0">
+							<p class="mb-0 small">
 								<strong>Your privacy matters</strong>. Essential cookies enable core functionality. Analytics cookies are disabled until explicit consent is given via <a href="#" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover" data-bs-toggle="modal" data-bs-target="#privacyModal" data-activate-tab="cookiesTab">Cookie Preferences</a>.
-								<br><strong>Platform Infrastructure:</strong> Proprietary Static Publishing Architecture developed by Leothar Company.
-								<br>&copy; <span id="currentYear"></span> SOLAV Journal. This is an open access journal distributed under the 
+        						<br><span class="fw-semibold">Articles:</span> Open access under 
+        						<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" class="text-decoration-none">CC BY 4.0</a>. Authors retain copyright.
+								<br><span class="fw-semibold">Platform:</span> Website design, software &amp; site content © Leothar Company 2025–2026. All rights reserved.
 								<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover">CC BY 4.0</a>.
 								<ul class="list-inline col-12 p-0 m-0 pt-2">
 									<li class="list-inline-item p-0 m-0"><a href="/privacy" class="link-primary link-underline-opacity-25 link-underline-opacity-100-hover link-offset-2">Privacy Policy</a><span class="text-primary p-0 m-0 px-2">●</span></li>
@@ -849,10 +917,10 @@
 	
 		<script src="/js/jarallax.js"></script>
 		<script src="/js/swiper.js"></script>
-		<script src="/js/js.js?v=20260311"></script>
+		<script src="/js/js.js?v=20261129"></script>
 		<script>
 			document.querySelectorAll('.mobile-nav-link').forEach(function(link) { link.addEventListener('click', function() { document.querySelectorAll('.offcanvas.show').forEach(function(el) { const instance = bootstrap.Offcanvas.getInstance(el); if (instance) { instance.hide(); } }); }); });
-			document.getElementById('currentYear').textContent = new Date().getFullYear();
+			
 			(() => {
 				'use strict';
 				const getStoredTheme = () => localStorage.getItem('theme');

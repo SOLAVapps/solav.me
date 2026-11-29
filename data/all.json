@@ -1,5 +1,5 @@
 {
-	"year": "2025",
+	"years": ["2025", "2026"],
 	"articles": [
 		{
 		"id": "s2026781212",
@@ -49,7 +49,7 @@
 		"abstract_url": "https://solav.me/a/s2026781212",
 		"download_url": "https://solav.me/p/s2026781212.pdf",
 		"received_date": "2026-10-07",
-		"evaluated_date": "2026-10-010",
+		"evaluated_date": "2026-10-10",
 		"peer_reviewed_date": "2026-11-06",
 		"accepted_date": "2026-11-09",
 		"published_date": "2026-11-12",
@@ -150,7 +150,6 @@
 			"Industrial Symbiosis",
 			"Resource Flow Optimization",
 			"Agro",
-			"Industrial Symbiosis",
 			"Circular Economy",
 			"Supply Chain Optimization"
 		],
@@ -170,7 +169,7 @@
 		"published_date": "2026-07-12",
 		"volume": "2",
 		"pages": "154-169",
-		"citation_count": 0,
+		"citation_count": 1,
 		"date": "2026-07-12",
 		"language": "en",
 		"license": "CC BY 4.0",
@@ -290,7 +289,7 @@
 				"Writing – Review & Editing"
 			],
 			"email": "moekoozaki@proton.me",
-			"orcid": "0009-0009-6018-7405"
+			"orcid": ""
 			}
 		],
 		"keywords": [
@@ -376,9 +375,9 @@
 		"authors": [
 			{
 			"id": "00010095",
-			"name": "P. Herwig, Edmund",
-			"name_first": "Edmund",
-			"name_last": "P. Herwig",
+			"name": "Herwig, Edmund P.",
+			"name_first": "Edmund P.",
+			"name_last": "Herwig",
 			"corresponding": 1,
 			"affiliation": "Independent Researcher",
 			"roles": [
@@ -453,7 +452,7 @@
 			"name_first": "Husma",
 			"name_last": "Ali",
 			"corresponding": 1,
-			"affiliation": "Faculty of Informatics Engineering, Latakia, Syira",
+			"affiliation": "Faculty of Informatics Engineering, Latakia, Syria",
 			"roles": [
 				"Conceptualization",
 				"Writing – Original Draft",
@@ -777,7 +776,7 @@
 		"published_date": "2025-11-06",
 		"volume": "1",
 		"pages": "74-91",
-		"citation_count": 0,
+		"citation_count": 1,
 		"date": "2025-11-06",
 		"language": "en",
 		"license": "CC BY 4.0"
@@ -902,7 +901,7 @@
 			"name_last": "Jredeh",
 			"name": "Jredeh, Musaab",
 			"corresponding": 1,
-			"affiliation": "Independent Researcher",
+			"affiliation": "Independent Researcher, Scholarly Communication Studies",
 			"roles": ["Conceptualization", "Methodology", "Writing – Original Draft"],
 			"email": "musaab-j-2016@gmail.com",
 			"orcid": ""
@@ -944,8 +943,8 @@
 		"authors": [
 		{
 			"id": "00010082",
-			"name_first": "Rizq",
-			"name_last": "Khalil",
+			"name_first": "Khalil",
+			"name_last": "Rizq",
 			"name": "Rizq, Khalil",
 			"corresponding": 1,
 			"affiliation": "Independent Researcher, Scholarly Communication Studies",
@@ -972,7 +971,7 @@
 		"volume": "1",
 		"pages": "7-16",
 		"citation_count": 0,
-		"date": "2025-05-05",
+		"date": "2025-06-06",
 		"language": "en",
 		"license": "CC BY 4.0"
 		},{
